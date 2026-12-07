@@ -1,6 +1,7 @@
 from collections import deque
 import heapq
 
+
 def obter_vizinhos(labirinto, posicao):
     linha, coluna = posicao
     vizinhos = []
@@ -11,6 +12,7 @@ def obter_vizinhos(labirinto, posicao):
                 vizinhos.append((l, c))
     return vizinhos
 
+
 def reconstruir_caminho(anteriores, destino):
     caminho = []
     atual = destino
@@ -19,12 +21,15 @@ def reconstruir_caminho(anteriores, destino):
         atual = anteriores[atual]
     return caminho[::-1]
 
+
 def heuristica(atual, destino):
     return abs(atual[0] - destino[0]) + abs(atual[1] - destino[1])
+
 
 # Cada busca deve retornar (caminho, explorados): duas listas de coordenadas.
 # Se não existir caminho, retorne uma lista vazia para caminho.
 # explorados deve conter as posições processadas, na ordem da busca.
+
 
 def bfs(labirinto, inicio, destino):
     # TODO: implementar utilizando deque.

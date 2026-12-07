@@ -18,6 +18,7 @@ TAMANHO = 56
 CORES = {"livre": "#f1f5f9", "parede": "#334155", "inicio": "#2563eb",
          "destino": "#dc2626", "explorado": "#93c5fd", "caminho": "#22c55e"}
 
+
 def main():
     janela = tk.Tk()
     janela.title("Laboratório de algoritmos de busca")
@@ -100,6 +101,7 @@ def main():
     ttk.Button(controles, text="Limpar", command=limpar).pack(side="left", expand=True, fill="x", padx=2)
     desenhar()
     janela.mainloop()
+
 
 if __name__ == "__main__":
     main()
